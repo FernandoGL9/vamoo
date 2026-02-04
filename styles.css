@@ -1,0 +1,55 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ffffffce 1%, #d39);
+}
+.card{
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(20px);
+    width: 320px;
+    height: auto;
+    margin: auto;
+    margin-top: 100px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.306);
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.059);
+}
+.nombre{
+    text-align: center;
+}
+.pregunta{
+    box-sizing: border-box;
+    padding: 3px;
+    min-width: 60%;
+    margin: auto;
+    padding-left: 10%;
+    padding-right: 10px;
+    background-color: #ffffff77; 
+    backdrop-filter: blur(60px);  
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #fff6;
+    box-shadow: 0 0 16px 1px rgba(0, 0, 0, 0.205);
+    font-size: 27px;
+}
+a{
+    text-decoration: none;
+}
+.respuesta{
+    position: relative;
+    box-sizing: border-box;
+    margin-top: 20px;
+    width: 100%;
+    height: 20vh;
+    background-color: #ffffff5b;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.418);
+    align-content: center; 
+    padding-left: 20%;
+    box-shadow: 0 0 17px 1px rgba(0, 0, 0, 0.068);
+}
+img{
+    margin-top: 17px;
+    padding-left: 20px;
+}
